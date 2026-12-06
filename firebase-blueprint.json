@@ -1,0 +1,452 @@
+{
+  "entities": {
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Public creator channel profile without PII",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "username": { "type": "string" },
+        "bio": { "type": "string" },
+        "avatarUrl": { "type": "string" },
+        "subscribersCount": { "type": "integer" },
+        "videosCount": { "type": "integer" },
+        "banned": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": ["userId", "displayName", "username", "subscribersCount", "videosCount", "banned", "createdAt", "updatedAt"]
+    },
+    "PrivateAccountInfo": {
+      "title": "PrivateAccountInfo",
+      "description": "Private user account PII, preferences, FCM token, and blocked users",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "fcmToken": { "type": "string" },
+        "languageCode": { "type": "string", "enum": ["ar", "en"] },
+        "themeMode": { "type": "string", "enum": ["SYSTEM", "LIGHT", "DARK"] },
+        "locationConsent": { "type": "boolean" },
+        "blockedUserIds": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "email", "languageCode", "themeMode", "locationConsent", "blockedUserIds", "createdAt", "updatedAt"]
+    },
+    "SavedVideoRef": {
+      "title": "SavedVideoRef",
+      "description": "User saved/bookmarked video reference",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "title": { "type": "string" },
+        "thumbnailUrl": { "type": "string" },
+        "authorName": { "type": "string" },
+        "durationSec": { "type": "integer" },
+        "shortVideo": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "title", "authorName", "durationSec", "shortVideo", "createdAt"]
+    },
+    "WatchHistoryItem": {
+      "title": "WatchHistoryItem",
+      "description": "User watch history entry with resume position",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "title": { "type": "string" },
+        "thumbnailUrl": { "type": "string" },
+        "authorName": { "type": "string" },
+        "durationSec": { "type": "integer" },
+        "watchedPositionMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "title", "authorName", "durationSec", "watchedPositionMs", "createdAt", "updatedAt"]
+    },
+    "Subscription": {
+      "title": "Subscription",
+      "description": "Channel subscription record",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "channelId": { "type": "string" },
+        "channelName": { "type": "string" },
+        "channelAvatarUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "channelId", "channelName", "createdAt"]
+    },
+    "AppNotification": {
+      "title": "AppNotification",
+      "description": "User notification entry",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "type": { "type": "string", "enum": ["NEW_VIDEO", "NEW_PHOTO", "COMMENT", "SUBSCRIPTION", "CHAT_MESSAGE", "ADMIN_ANNOUNCEMENT", "PAYOUT_UPDATE"] },
+        "targetVideoId": { "type": "string" },
+        "readFlag": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "body", "type", "readFlag", "createdAt"]
+    },
+    "VideoItem": {
+      "title": "VideoItem",
+      "description": "Video metadata published to Video Plus",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatarUrl": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "videoUrl": { "type": "string" },
+        "thumbnailUrl": { "type": "string" },
+        "privacy": { "type": "string", "enum": ["PUBLIC", "PRIVATE", "UNLISTED"] },
+        "shortVideo": { "type": "boolean" },
+        "durationSec": { "type": "integer" },
+        "viewsCount": { "type": "integer" },
+        "likesCount": { "type": "integer" },
+        "dislikesCount": { "type": "integer" },
+        "commentsCount": { "type": "integer" },
+        "locationLabel": { "type": "string" },
+        "qualityLabels": { "type": "array" },
+        "status": { "type": "string", "enum": ["ACTIVE", "REMOVED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "authorName", "title", "description", "category", "videoUrl", "thumbnailUrl", "privacy", "shortVideo", "durationSec", "viewsCount", "likesCount", "dislikesCount", "commentsCount", "status", "createdAt", "updatedAt"]
+    },
+    "VideoVote": {
+      "title": "VideoVote",
+      "description": "Per-user vote preventing duplicate likes or dislikes",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "voteType": { "type": "string", "enum": ["LIKE", "DISLIKE"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "voteType", "createdAt", "updatedAt"]
+    },
+    "VideoComment": {
+      "title": "VideoComment",
+      "description": "Comment or reply on a video",
+      "type": "object",
+      "properties": {
+        "videoId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatarUrl": { "type": "string" },
+        "text": { "type": "string" },
+        "parentCommentId": { "type": "string" },
+        "likesCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["videoId", "authorId", "authorName", "text", "likesCount", "createdAt", "updatedAt"]
+    },
+    "PhotoPost": {
+      "title": "PhotoPost",
+      "description": "Cloud photo post published by a channel creator",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatarUrl": { "type": "string" },
+        "title": { "type": "string" },
+        "caption": { "type": "string" },
+        "category": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "qualityLabel": { "type": "string" },
+        "privacy": { "type": "string", "enum": ["PUBLIC", "PRIVATE", "UNLISTED"] },
+        "likesCount": { "type": "integer" },
+        "commentsCount": { "type": "integer" },
+        "locationLabel": { "type": "string" },
+        "status": { "type": "string", "enum": ["ACTIVE", "REMOVED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "authorName", "title", "caption", "category", "imageUrl", "qualityLabel", "privacy", "likesCount", "commentsCount", "status", "createdAt", "updatedAt"]
+    },
+    "PhotoPostLike": {
+      "title": "PhotoPostLike",
+      "description": "Per-user like on a photo post preventing duplicate likes",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "postId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "postId", "createdAt"]
+    },
+    "PhotoPostComment": {
+      "title": "PhotoPostComment",
+      "description": "Comment on a photo post",
+      "type": "object",
+      "properties": {
+        "postId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatarUrl": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["postId", "authorId", "authorName", "text", "createdAt", "updatedAt"]
+    },
+    "ChatThread": {
+      "title": "ChatThread",
+      "description": "Direct cloud conversation between two users/channels",
+      "type": "object",
+      "properties": {
+        "participantIds": { "type": "array" },
+        "participantNames": { "type": "object" },
+        "participantAvatars": { "type": "object" },
+        "lastMessage": { "type": "string" },
+        "lastSenderId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["participantIds", "participantNames", "lastMessage", "lastSenderId", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Single message inside a cloud conversation thread",
+      "type": "object",
+      "properties": {
+        "chatId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderAvatarUrl": { "type": "string" },
+        "participantIds": { "type": "array" },
+        "text": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["chatId", "senderId", "senderName", "participantIds", "text", "createdAt"]
+    },
+    "VideoCategory": {
+      "title": "VideoCategory",
+      "description": "Cloud-managed video category",
+      "type": "object",
+      "properties": {
+        "nameAr": { "type": "string" },
+        "nameEn": { "type": "string" },
+        "slug": { "type": "string" },
+        "sortOrder": { "type": "integer" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["nameAr", "nameEn", "slug", "sortOrder", "active", "createdAt", "updatedAt"]
+    },
+    "VideoReport": {
+      "title": "VideoReport",
+      "description": "User-submitted moderation report",
+      "type": "object",
+      "properties": {
+        "reporterId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "videoTitle": { "type": "string" },
+        "targetUserId": { "type": "string" },
+        "reason": { "type": "string" },
+        "details": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "REVIEWED", "DISMISSED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterId", "videoId", "videoTitle", "targetUserId", "reason", "status", "createdAt", "updatedAt"]
+    },
+    "AdminAnnouncement": {
+      "title": "AdminAnnouncement",
+      "description": "Cloud announcement pushed by admins",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "title", "message", "active", "createdAt", "updatedAt"]
+    },
+    "AppCloudConfig": {
+      "title": "AppCloudConfig",
+      "description": "Cloud app version and update notification metadata",
+      "type": "object",
+      "properties": {
+        "latestVersionCode": { "type": "integer" },
+        "latestVersionName": { "type": "string" },
+        "updateNotesAr": { "type": "string" },
+        "updateNotesEn": { "type": "string" },
+        "downloadUrl": { "type": "string" },
+        "forceUpdate": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["latestVersionCode", "latestVersionName", "updateNotesAr", "updateNotesEn", "downloadUrl", "forceUpdate", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized admin UID record",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "role": { "type": "string", "enum": ["ADMIN", "SUPER_ADMIN"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "role", "createdAt"]
+    },
+    "MonetizationConfig": {
+      "title": "MonetizationConfig",
+      "description": "Platform revenue split and viewer/creator rewards rates",
+      "type": "object",
+      "properties": {
+        "ownerEmail": { "type": "string" },
+        "ownerSharePercent": { "type": "integer" },
+        "creatorSharePercent": { "type": "integer" },
+        "viewerSharePercent": { "type": "integer" },
+        "usdPer1000ViewsCents": { "type": "integer" },
+        "viewerPointsPerWatch": { "type": "integer" },
+        "minPayoutCents": { "type": "integer" },
+        "payoutMethodNote": { "type": "string" },
+        "monetizationEnabled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerEmail", "ownerSharePercent", "creatorSharePercent", "viewerSharePercent", "usdPer1000ViewsCents", "viewerPointsPerWatch", "minPayoutCents", "payoutMethodNote", "monetizationEnabled", "updatedAt"]
+    },
+    "RewardWallet": {
+      "title": "RewardWallet",
+      "description": "Per-user viewer engagement points and settlement ledger",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "watchedCount": { "type": "integer" },
+        "viewerPoints": { "type": "integer" },
+        "bonusEarnedCents": { "type": "integer" },
+        "paidOutCents": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "watchedCount", "viewerPoints", "bonusEarnedCents", "paidOutCents", "createdAt", "updatedAt"]
+    },
+    "PayoutRequest": {
+      "title": "PayoutRequest",
+      "description": "Creator, viewer, or owner payout withdrawal request",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "userName": { "type": "string" },
+        "userEmail": { "type": "string" },
+        "roleType": { "type": "string", "enum": ["CREATOR", "VIEWER", "OWNER"] },
+        "amountCents": { "type": "integer" },
+        "payoutMethod": { "type": "string" },
+        "payoutDestination": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "APPROVED", "PAID", "REJECTED"] },
+        "adminNote": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "userName", "userEmail", "roleType", "amountCents", "payoutMethod", "payoutDestination", "status", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/PublicProfile" },
+      "description": "Public creator profiles"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/PrivateAccountInfo" },
+      "description": "Private PII and user settings"
+    },
+    "/users/{userId}/saved/{videoId}": {
+      "schema": { "$ref": "#/entities/SavedVideoRef" },
+      "description": "User saved videos"
+    },
+    "/users/{userId}/history/{videoId}": {
+      "schema": { "$ref": "#/entities/WatchHistoryItem" },
+      "description": "User watch history"
+    },
+    "/users/{userId}/subscriptions/{channelId}": {
+      "schema": { "$ref": "#/entities/Subscription" },
+      "description": "User channel subscriptions"
+    },
+    "/users/{userId}/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/AppNotification" },
+      "description": "User inbox notifications"
+    },
+    "/users/{userId}/wallet/{docId}": {
+      "schema": { "$ref": "#/entities/RewardWallet" },
+      "description": "User reward wallet ledger"
+    },
+    "/videos/{videoId}": {
+      "schema": { "$ref": "#/entities/VideoItem" },
+      "description": "Published videos"
+    },
+    "/videos/{videoId}/votes/{userId}": {
+      "schema": { "$ref": "#/entities/VideoVote" },
+      "description": "Per-user video votes"
+    },
+    "/videos/{videoId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/VideoComment" },
+      "description": "Video comments and replies"
+    },
+    "/photo_posts/{postId}": {
+      "schema": { "$ref": "#/entities/PhotoPost" },
+      "description": "Published cloud photo posts"
+    },
+    "/photo_posts/{postId}/likes/{userId}": {
+      "schema": { "$ref": "#/entities/PhotoPostLike" },
+      "description": "Per-user likes on photo posts"
+    },
+    "/photo_posts/{postId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/PhotoPostComment" },
+      "description": "Comments on photo posts"
+    },
+    "/chats/{chatId}": {
+      "schema": { "$ref": "#/entities/ChatThread" },
+      "description": "Direct user/channel cloud chat threads"
+    },
+    "/chats/{chatId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Messages inside a cloud chat thread"
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/VideoCategory" },
+      "description": "Cloud video categories"
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/VideoReport" },
+      "description": "Video violation reports"
+    },
+    "/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/AdminAnnouncement" },
+      "description": "Admin global announcements"
+    },
+    "/app_config/{configId}": {
+      "schema": { "$ref": "#/entities/AppCloudConfig" },
+      "description": "Cloud app version config"
+    },
+    "/monetization_config/{configId}": {
+      "schema": { "$ref": "#/entities/MonetizationConfig" },
+      "description": "Cloud monetization & revenue-share config"
+    },
+    "/payout_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/PayoutRequest" },
+      "description": "Creator and viewer payout requests"
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Server-verified admin registry"
+    }
+  }
+}

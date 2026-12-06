@@ -1,0 +1,6 @@
+{
+  "name": "Video Plus",
+  "description": "Video Plus (فيديو بلس) - منصة تواصل اجتماعي لمشاركة ومشاهدة الفيديوهات القصيرة والطويلة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">فيديو بلس</string>
+    <string name="notification_channel_id">video_plus_alerts_v2</string>
+    <string name="notification_channel_name">إشعارات فيديو بلس</string>
+    <string name="error_message_generic">حدث خطأ ما، يرجى المحاولة مرة أخرى.</string>
+    <string name="error_message_auth_cancelled">تم إلغاء تسجيل الدخول. اضغط للمتابعة.</string>
+    <string name="privacy_policy_title">سياسة الخصوصية</string>
+</resources>

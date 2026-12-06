@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Video Plus</string>
+    <string name="notification_channel_id">video_plus_alerts_v2</string>
+    <string name="notification_channel_name">Video Plus Notifications</string>
+    <string name="error_message_generic">Something went wrong. Please try again.</string>
+    <string name="error_message_auth_cancelled">Sign-in was cancelled. Tap below to continue.</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+</resources>

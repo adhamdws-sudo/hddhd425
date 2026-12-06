@@ -1,0 +1,366 @@
+i/upload/UploadScreen.kt:133:20: Unresolved reference 'ActivityResultContracts'. [kotlin]
+contract = ActivityResultContracts.PickVisualMedia(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:134:22: Cannot infer type for value parameter 'uri'. Specify it explicitly. [kotlin]
+onResult = { uri -> if (uri != null) selectedVideoUri = uri }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:137:35: Unresolved reference 'rememberLauncherForActivityResult'. [kotlin]
+val thumbnailPickerLauncher = rememberLauncherForActivityResult(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:138:20: Unresolved reference 'ActivityResultContracts'. [kotlin]
+contract = ActivityResultContracts.PickVisualMedia(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:139:22: Cannot infer type for value parameter 'uri'. Specify it explicitly. [kotlin]
+onResult = { uri -> if (uri != null) selectedThumbnailUri = uri }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:144:22: Unresolved reference 'LocationServices'. [kotlin]
+val client = LocationServices.getFusedLocationProviderClient(context)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:145:52: Cannot infer type for value parameter 'loc'. Specify it explicitly. [kotlin]
+client.lastLocation.addOnSuccessListener { loc ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:150:66: Unresolved reference 'latitude' on receiver of type 'Any'. [kotlin]
+val addresses = geocoder.getFromLocation(loc.latitude, loc.longitude, 1)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:150:80: Unresolved reference 'longitude' on receiver of type 'Any'. [kotlin]
+val addresses = geocoder.getFromLocation(loc.latitude, loc.longitude, 1)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:154:76: Unresolved reference 'latitude' on receiver of type 'Any'. [kotlin]
+.ifBlank { "${String.format(Locale.US, "%.2f", loc.latitude)}, ${String.format(Locale.US, "%.2f", loc.longitude)}" }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:154:127: Unresolved reference 'longitude' on receiver of type 'Any'. [kotlin]
+.ifBlank { "${String.format(Locale.US, "%.2f", loc.latitude)}, ${String.format(Locale.US, "%.2f", loc.longitude)}" }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:156:77: Unresolved reference 'latitude' on receiver of type 'Any'. [kotlin]
+locationLabel = "${String.format(Locale.US, "%.2f", loc.latitude)}, ${String.format(Locale.US, "%.2f", loc.longitude)}"
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:156:128: Unresolved reference 'longitude' on receiver of type 'Any'. [kotlin]
+locationLabel = "${String.format(Locale.US, "%.2f", loc.latitude)}, ${String.format(Locale.US, "%.2f", loc.longitude)}"
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:162:38: Unresolved reference 'rememberLauncherForActivityResult'. [kotlin]
+val locationPermissionLauncher = rememberLauncherForActivityResult(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:163:20: Unresolved reference 'ActivityResultContracts'. [kotlin]
+contract = ActivityResultContracts.RequestPermission(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:164:22: Cannot infer type for value parameter 'granted'. Specify it explicitly. [kotlin]
+onResult = { granted ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:174:29: Unresolved reference 'remember'. [kotlin]
+val defaultCategories = remember(strings.isArabic) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:185:5: Unresolved reference 'Column'. [kotlin]
+Column(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:186:20: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:188:25: Unresolved reference 'MaterialTheme'. [kotlin]
+.background(MaterialTheme.colorScheme.background)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:189:29: Unresolved reference 'rememberScrollState'. [kotlin]
+.verticalScroll(rememberScrollState())
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:190:25: Unresolved reference 'dp'. [kotlin]
+.padding(16.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:191:31: Unresolved reference 'Arrangement'. [kotlin]
+verticalArrangement = Arrangement.spacedBy(14.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:191:55: Unresolved reference 'dp'. [kotlin]
+verticalArrangement = Arrangement.spacedBy(14.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:193:9: Unresolved reference 'Text'. [kotlin]
+Text(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:195:21: Unresolved reference 'MaterialTheme'. [kotlin]
+style = MaterialTheme.typography.headlineSmall,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:196:21: Unresolved reference 'MaterialTheme'. [kotlin]
+color = MaterialTheme.colorScheme.onBackground
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:200:9: Unresolved reference 'Row'. [kotlin]
+Row(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:201:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.fillMaxWidth(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:202:37: Unresolved reference 'Arrangement'. [kotlin]
+horizontalArrangement = Arrangement.spacedBy(10.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:202:61: Unresolved reference 'dp'. [kotlin]
+horizontalArrangement = Arrangement.spacedBy(10.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:204:13: Unresolved reference 'OutlinedButton'. [kotlin]
+OutlinedButton(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:206:48: Unresolved reference 'PickVisualMediaRequest'. [kotlin]
+videoPickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:206:71: Unresolved reference 'ActivityResultContracts'. [kotlin]
+videoPickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:208:28: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:212:17: Unresolved reference 'Icon'. [kotlin]
+Icon(Icons.Default.VideoLibrary, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:212:22: Unresolved reference 'Icons'. [kotlin]
+Icon(Icons.Default.VideoLibrary, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:212:88: Unresolved reference 'Modifier'. [kotlin]
+Icon(Icons.Default.VideoLibrary, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:212:105: Unresolved reference 'dp'. [kotlin]
+Icon(Icons.Default.VideoLibrary, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:213:17: Unresolved reference 'Spacer'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:213:35: Unresolved reference 'Modifier'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:213:52: Unresolved reference 'dp'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:214:17: Unresolved reference 'Text'. [kotlin]
+Text(strings.pickVideoFromDevice, maxLines = 1)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:216:13: Unresolved reference 'OutlinedButton'. [kotlin]
+OutlinedButton(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:218:28: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:222:17: Unresolved reference 'Icon'. [kotlin]
+Icon(Icons.Default.Videocam, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:222:22: Unresolved reference 'Icons'. [kotlin]
+Icon(Icons.Default.Videocam, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:222:84: Unresolved reference 'Modifier'. [kotlin]
+Icon(Icons.Default.Videocam, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:222:101: Unresolved reference 'dp'. [kotlin]
+Icon(Icons.Default.Videocam, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:223:17: Unresolved reference 'Spacer'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:223:35: Unresolved reference 'Modifier'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:223:52: Unresolved reference 'dp'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:224:17: Unresolved reference 'Text'. [kotlin]
+Text(strings.recordVideoCamera, maxLines = 1)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:229:13: Unresolved reference 'Card'. [kotlin]
+Card(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:230:26: Unresolved reference 'CardDefaults'. [kotlin]
+colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:230:67: Unresolved reference 'MaterialTheme'. [kotlin]
+colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:231:25: Unresolved reference 'RoundedCornerShape'. [kotlin]
+shape = RoundedCornerShape(14.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:231:47: Unresolved reference 'dp'. [kotlin]
+shape = RoundedCornerShape(14.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:233:17: Unresolved reference 'Row'. [kotlin]
+Row(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:234:32: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:236:37: Unresolved reference 'dp'. [kotlin]
+.padding(12.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:237:41: Unresolved reference 'Alignment'. [kotlin]
+verticalAlignment = Alignment.CenterVertically,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:238:45: Unresolved reference 'Arrangement'. [kotlin]
+horizontalArrangement = Arrangement.SpaceBetween
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:240:21: Unresolved reference 'Text'. [kotlin]
+Text(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:241:53: Unresolved reference 'lastPathSegment'. [kotlin]
+text = "${selectedVideoUri?.lastPathSegment ?: "video.mp4"} • ${formatDuration(detectedDurationSec)}",
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:242:33: Unresolved reference 'MaterialTheme'. [kotlin]
+style = MaterialTheme.typography.bodyMedium
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:244:21: Unresolved reference 'TextButton'. [kotlin]
+TextButton(onClick = { selectedVideoUri = null }) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:245:25: Unresolved reference 'Text'. [kotlin]
+Text(strings.cancel)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:252:9: Unresolved reference 'Row'. [kotlin]
+Row(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:253:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.fillMaxWidth(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:254:33: Unresolved reference 'Alignment'. [kotlin]
+verticalAlignment = Alignment.CenterVertically,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:255:37: Unresolved reference 'Arrangement'. [kotlin]
+horizontalArrangement = Arrangement.spacedBy(12.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:255:61: Unresolved reference 'dp'. [kotlin]
+horizontalArrangement = Arrangement.spacedBy(12.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:257:13: Unresolved reference 'OutlinedButton'. [kotlin]
+OutlinedButton(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:259:52: Unresolved reference 'PickVisualMediaRequest'. [kotlin]
+thumbnailPickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:259:75: Unresolved reference 'ActivityResultContracts'. [kotlin]
+thumbnailPickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:261:28: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.testTag("upload_pick_thumbnail_button")
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:263:17: Unresolved reference 'Icon'. [kotlin]
+Icon(Icons.Default.Image, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:263:22: Unresolved reference 'Icons'. [kotlin]
+Icon(Icons.Default.Image, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:263:81: Unresolved reference 'Modifier'. [kotlin]
+Icon(Icons.Default.Image, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:263:98: Unresolved reference 'dp'. [kotlin]
+Icon(Icons.Default.Image, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:264:17: Unresolved reference 'Spacer'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:264:35: Unresolved reference 'Modifier'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:264:52: Unresolved reference 'dp'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:265:17: Unresolved reference 'Text'. [kotlin]
+Text(strings.pickThumbnail)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:268:17: Unresolved reference 'AsyncImage'. [kotlin]
+AsyncImage(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:271:36: Unresolved reference 'ContentScale'. [kotlin]
+contentScale = ContentScale.Crop,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:272:32: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:273:42: Unresolved reference 'dp'. [kotlin]
+.size(width = 88.dp, height = 50.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:273:58: Unresolved reference 'dp'. [kotlin]
+.size(width = 88.dp, height = 50.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:274:31: Unresolved reference 'RoundedCornerShape'. [kotlin]
+.clip(RoundedCornerShape(10.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:274:53: Unresolved reference 'dp'. [kotlin]
+.clip(RoundedCornerShape(10.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:279:9: Unresolved reference 'OutlinedTextField'. [kotlin]
+OutlinedTextField(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:281:39: Unresolved reference 'it'. [kotlin]
+onValueChange = { title = it },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:282:23: Unresolved reference 'Text'. [kotlin]
+label = { Text(strings.videoTitleLabel) },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:284:21: Unresolved reference 'RoundedCornerShape'. [kotlin]
+shape = RoundedCornerShape(14.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:284:43: Unresolved reference 'dp'. [kotlin]
+shape = RoundedCornerShape(14.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:285:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:290:9: Unresolved reference 'OutlinedTextField'. [kotlin]
+OutlinedTextField(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:292:45: Unresolved reference 'it'. [kotlin]
+onValueChange = { description = it },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:293:23: Unresolved reference 'Text'. [kotlin]
+label = { Text(strings.videoDescLabel) },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:296:21: Unresolved reference 'RoundedCornerShape'. [kotlin]
+shape = RoundedCornerShape(14.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:296:43: Unresolved reference 'dp'. [kotlin]
+shape = RoundedCornerShape(14.dp),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:297:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:302:9: Unresolved reference 'Text'. [kotlin]
+Text(strings.categoryLabel, style = MaterialTheme.typography.titleSmall)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:302:45: Unresolved reference 'MaterialTheme'. [kotlin]
+Text(strings.categoryLabel, style = MaterialTheme.typography.titleSmall)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:303:9: Unresolved reference 'LazyRow'. [kotlin]
+LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:303:41: Unresolved reference 'Arrangement'. [kotlin]
+LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:303:64: Unresolved reference 'dp'. [kotlin]
+LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:304:13: Unresolved reference 'items'. [kotlin]
+items(effectiveCategories, key = { it.slug }) { cat ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:304:48: Unresolved reference 'it'. [kotlin]
+items(effectiveCategories, key = { it.slug }) { cat ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:304:61: Cannot infer type for value parameter 'cat'. Specify it explicitly. [kotlin]
+items(effectiveCategories, key = { it.slug }) { cat ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:305:17: Unresolved reference 'FilterChip'. [kotlin]
+FilterChip(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:306:56: Unresolved reference 'slug'. [kotlin]
+selected = selectedCategory == cat.slug,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:307:56: Unresolved reference 'slug'. [kotlin]
+onClick = { selectedCategory = cat.slug },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:308:31: Unresolved reference 'Text'. [kotlin]
+label = { Text(if (strings.isArabic) cat.nameAr else cat.nameEn) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:308:62: Unresolved reference 'nameAr'. [kotlin]
+label = { Text(if (strings.isArabic) cat.nameAr else cat.nameEn) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:308:78: Unresolved reference 'nameEn'. [kotlin]
+label = { Text(if (strings.isArabic) cat.nameAr else cat.nameEn) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:313:9: Unresolved reference 'Text'. [kotlin]
+Text(strings.privacyLabel, style = MaterialTheme.typography.titleSmall)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:313:44: Unresolved reference 'MaterialTheme'. [kotlin]
+Text(strings.privacyLabel, style = MaterialTheme.typography.titleSmall)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:314:9: Unresolved reference 'Row'. [kotlin]
+Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:314:37: Unresolved reference 'Arrangement'. [kotlin]
+Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:314:60: Unresolved reference 'dp'. [kotlin]
+Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:315:13: Unresolved reference 'FilterChip'. [kotlin]
+FilterChip(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:318:27: Unresolved reference 'Text'. [kotlin]
+label = { Text(strings.privacyPublic) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:320:13: Unresolved reference 'FilterChip'. [kotlin]
+FilterChip(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:323:27: Unresolved reference 'Text'. [kotlin]
+label = { Text(strings.privacyUnlisted) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:325:13: Unresolved reference 'FilterChip'. [kotlin]
+FilterChip(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:328:27: Unresolved reference 'Text'. [kotlin]
+label = { Text(strings.privacyPrivate) }
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:332:9: Unresolved reference 'Row'. [kotlin]
+Row(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:333:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.fillMaxWidth(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:334:33: Unresolved reference 'Alignment'. [kotlin]
+verticalAlignment = Alignment.CenterVertically,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:335:37: Unresolved reference 'Arrangement'. [kotlin]
+horizontalArrangement = Arrangement.SpaceBetween
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:337:13: Unresolved reference 'Text'. [kotlin]
+Text(strings.markAsShort, style = MaterialTheme.typography.bodyLarge)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:337:47: Unresolved reference 'MaterialTheme'. [kotlin]
+Text(strings.markAsShort, style = MaterialTheme.typography.bodyLarge)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:338:13: Unresolved reference 'Switch'. [kotlin]
+Switch(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:340:52: Unresolved reference 'it'. [kotlin]
+onCheckedChange = { isShortVideo = it },
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:341:28: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.testTag("upload_short_switch")
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:346:9: Unresolved reference 'Row'. [kotlin]
+Row(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:347:24: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.fillMaxWidth(),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:348:33: Unresolved reference 'Alignment'. [kotlin]
+verticalAlignment = Alignment.CenterVertically,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:349:37: Unresolved reference 'Arrangement'. [kotlin]
+horizontalArrangement = Arrangement.SpaceBetween
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:351:13: Unresolved reference 'Column'. [kotlin]
+Column(modifier = Modifier.weight(1f)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:351:31: Unresolved reference 'Modifier'. [kotlin]
+Column(modifier = Modifier.weight(1f)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:352:17: Unresolved reference 'Row'. [kotlin]
+Row(verticalAlignment = Alignment.CenterVertically) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:352:41: Unresolved reference 'Alignment'. [kotlin]
+Row(verticalAlignment = Alignment.CenterVertically) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:353:21: Unresolved reference 'Icon'. [kotlin]
+Icon(Icons.Default.LocationOn, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:353:26: Unresolved reference 'Icons'. [kotlin]
+Icon(Icons.Default.LocationOn, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:353:90: Unresolved reference 'Modifier'. [kotlin]
+Icon(Icons.Default.LocationOn, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:353:107: Unresolved reference 'dp'. [kotlin]
+Icon(Icons.Default.LocationOn, contentDescription = null, modifier = Modifier.size(18.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:354:21: Unresolved reference 'Spacer'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:354:39: Unresolved reference 'Modifier'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:354:56: Unresolved reference 'dp'. [kotlin]
+Spacer(modifier = Modifier.width(6.dp))
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:355:21: Unresolved reference 'Text'. [kotlin]
+Text(strings.attachLocationOptional, style = MaterialTheme.typography.bodyLarge)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:355:66: Unresolved reference 'MaterialTheme'. [kotlin]
+Text(strings.attachLocationOptional, style = MaterialTheme.typography.bodyLarge)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:358:21: Unresolved reference 'Text'. [kotlin]
+Text(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:359:32: Smart cast to 'TypeVariable(K)?' is impossible, because 'locationLabel' is a delegated property. [kotlin]
+text = locationLabel ?: "",
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:360:33: Unresolved reference 'MaterialTheme'. [kotlin]
+style = MaterialTheme.typography.bodySmall,
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:361:33: Unresolved reference 'MaterialTheme'. [kotlin]
+color = MaterialTheme.colorScheme.secondary
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:365:13: Unresolved reference 'Switch'. [kotlin]
+Switch(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:367:37: Cannot infer type for value parameter 'checked'. Specify it explicitly. [kotlin]
+onCheckedChange = { checked ->
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:368:25: Unresolved reference 'not' for operator '!'. [kotlin]
+if (!checked) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:374:39: Unresolved reference 'ContextCompat'. [kotlin]
+val hasPerm = ContextCompat.checkSelfPermission(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:386:28: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.testTag("upload_location_switch")
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:392:13: Unresolved reference 'Card'. [kotlin]
+Card(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:393:26: Unresolved reference 'CardDefaults'. [kotlin]
+colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:393:67: Unresolved reference 'MaterialTheme'. [kotlin]
+colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:394:25: Unresolved reference 'RoundedCornerShape'. [kotlin]
+shape = RoundedCornerShape(16.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:394:47: Unresolved reference 'dp'. [kotlin]
+shape = RoundedCornerShape(16.dp)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:396:17: Unresolved reference 'Column'. [kotlin]
+Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:396:35: Unresolved reference 'Modifier'. [kotlin]
+Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:396:55: Unresolved reference 'dp'. [kotlin]
+Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:396:82: Unresolved reference 'Arrangement'. [kotlin]
+Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:396:106: Unresolved reference 'dp'. [kotlin]
+Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:397:21: Unresolved reference 'Text'. [kotlin]
+Text(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:399:33: Unresolved reference 'MaterialTheme'. [kotlin]
+style = MaterialTheme.typography.titleSmall
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:401:21: Unresolved reference 'LinearProgressIndicator'. [kotlin]
+LinearProgressIndicator(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:403:36: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.fillMaxWidth()
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:405:21: Unresolved reference 'OutlinedButton'. [kotlin]
+OutlinedButton(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:407:36: Unresolved reference 'Modifier'. [kotlin]
+modifier = Modifier.testTag("upload_cancel_button")
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:409:25: Unresolved reference 'Text'. [kotlin]
+Text(strings.cancelUpload)
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:414:13: Unresolved reference 'Card'. [kotlin]
+Card(
+error: /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/import-1795616060672-video-plus-1/app/src/main/java/com/example/ui/upload/UploadScreen.kt:415:26: Unresolved reference 'CardDefaults'. [kotlin]
+colors = CardDefaults.cardColors(containerColor =
